@@ -4,24 +4,18 @@ A pasta **`app-celular/`** é a versão da biblioteca que pode ser instalada no 
 Ela funciona sem o `server.py`: os livros, as capas e as marcações ficam guardados no próprio aparelho.
 Depois de instalado, o app abre mesmo sem internet.
 
-## 1. Publicar o app (uma vez só)
+## 1. Endereço do app
 
-O celular só instala o app se ele estiver num endereço **https://**.
-O serviço de hospedagem guarda apenas os arquivos do app. **Os seus livros nunca são enviados para lá.**
+O app está publicado no GitHub Pages:
 
-### Opção mais fácil: Netlify (grátis)
+**<https://kariny103.github.io/livros-da-kariny/>**
 
-1. Crie uma conta grátis em <https://app.netlify.com>.
-2. Abra <https://app.netlify.com/drop>.
-3. Arraste a pasta **`app-celular`** inteira para a página.
-4. O Netlify mostra um endereço como `https://nome-aleatorio.netlify.app`. Esse é o endereço do seu app.
-   Em *Site configuration → Change site name* você pode trocar por um nome mais fácil.
+A publicação é automática: sempre que algo da pasta `app-celular` é enviado ao GitHub (`git push`),
+o GitHub atualiza o app sozinho em 1 ou 2 minutos (veja a aba *Actions* do repositório).
+O GitHub guarda apenas os arquivos do app. **Os seus livros nunca são enviados para lá.**
 
-### Outra opção: GitHub Pages (grátis)
-
-1. Crie um repositório no GitHub e envie o **conteúdo** da pasta `app-celular` (o `index.html` precisa ficar na raiz).
-2. Em *Settings → Pages*, escolha a branch `main` e a pasta `/ (root)`.
-3. O endereço será `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
+> Se mudar algum arquivo do app, lembre de aumentar `VERSAO` em `app-celular/sw.js`
+> para os celulares baixarem a versão nova.
 
 ## 2. Instalar no celular
 
